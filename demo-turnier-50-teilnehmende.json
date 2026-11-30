@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "name": "Demo · 50 Teilnehmende",
+  "courts": 12,
+  "people": [
+    {
+      "id": "demo-001",
+      "name": "Anna Weber",
+      "level": 1
+    },
+    {
+      "id": "demo-002",
+      "name": "Ben Schneider",
+      "level": 2
+    },
+    {
+      "id": "demo-003",
+      "name": "Clara Hoffmann",
+      "level": 3
+    },
+    {
+      "id": "demo-004",
+      "name": "David Fischer",
+      "level": 1
+    },
+    {
+      "id": "demo-005",
+      "name": "Emilia Braun",
+      "level": 2
+    },
+    {
+      "id": "demo-006",
+      "name": "Felix Wagner",
+      "level": 3
+    },
+    {
+      "id": "demo-007",
+      "name": "Greta Meyer",
+      "level": 1
+    },
+    {
+      "id": "demo-008",
+      "name": "Hannes Becker",
+      "level": 2
+    },
+    {
+      "id": "demo-009",
+      "name": "Ida Schulz",
+      "level": 3
+    },
+    {
+      "id": "demo-010",
+      "name": "Jonas Richter",
+      "level": 1
+    },
+    {
+      "id": "demo-011",
+      "name": "Klara Neumann",
+      "level": 2
+    },
+    {
+      "id": "demo-012",
+      "name": "Lukas Wolf",
+      "level": 3
+    },
+    {
+      "id": "demo-013",
+      "name": "Mara Krüger",
+      "level": 1
+    },
+    {
+      "id": "demo-014",
+      "name": "Noah Hartmann",
+      "level": 2
+    },
+    {
+      "id": "demo-015",
+      "name": "Olivia Lange",
+      "level": 3
+    },
+    {
+      "id": "demo-016",
+      "name": "Paul Schmitt",
+      "level": 1
+    },
+    {
+      "id": "demo-017",
+      "name": "Rosa Werner",
+      "level": 2
+    },
+    {
+      "id": "demo-018",
+      "name": "Simon Krause",
+      "level": 3
+    },
+    {
+      "id": "demo-019",
+      "name": "Tessa Meier",
+      "level": 1
+    },
+    {
+      "id": "demo-020",
+      "name": "Uwe Roth",
+      "level": 2
+    },
+    {
+      "id": "demo-021",
+      "name": "Vera Schäfer",
+      "level": 3
+    },
+    {
+      "id": "demo-022",
+      "name": "Willi König",
+      "level": 1
+    },
+    {
+      "id": "demo-023",
+      "name": "Yara Vogel",
+      "level": 2
+    },
+    {
+      "id": "demo-024",
+      "name": "Zoe Peters",
+      "level": 3
+    },
+    {
+      "id": "demo-025",
+      "name": "Amelie Frank",
+      "level": 1
+    },
+    {
+      "id": "demo-026",
+      "name": "Bastian Albrecht",
+      "level": 2
+    },
+    {
+      "id": "demo-027",
+      "name": "Carla Seidel",
+      "level": 3
+    },
+    {
+      "id": "demo-028",
+      "name": "Dominik Fuchs",
+      "level": 1
+    },
+    {
+      "id": "demo-029",
+      "name": "Elisa Brandt",
+      "level": 2
+    },
+    {
+      "id": "demo-030",
+      "name": "Florian Kuhn",
+      "level": 3
+    },
+    {
+      "id": "demo-031",
+      "name": "Gina Walter",
+      "level": 1
+    },
+    {
+      "id": "demo-032",
+      "name": "Henrik Busch",
+      "level": 2
+    },
+    {
+      "id": "demo-033",
+      "name": "Isabel Ludwig",
+      "level": 3
+    },
+    {
+      "id": "demo-034",
+      "name": "Jakob Maier",
+      "level": 1
+    },
+    {
+      "id": "demo-035",
+      "name": "Lena Schulte",
+      "level": 2
+    },
+    {
+      "id": "demo-036",
+      "name": "Mats Keller",
+      "level": 3
+    },
+    {
+      "id": "demo-037",
+      "name": "Nele Böhm",
+      "level": 1
+    },
+    {
+      "id": "demo-038",
+      "name": "Oskar Schreiber",
+      "level": 2
+    },
+    {
+      "id": "demo-039",
+      "name": "Pia Herrmann",
+      "level": 3
+    },
+    {
+      "id": "demo-040",
+      "name": "Quentin Jäger",
+      "level": 1
+    },
+    {
+      "id": "demo-041",
+      "name": "Ronja Winter",
+      "level": 2
+    },
+    {
+      "id": "demo-042",
+      "name": "Sven Lorenz",
+      "level": 3
+    },
+    {
+      "id": "demo-043",
+      "name": "Tina Berger",
+      "level": 1
+    },
+    {
+      "id": "demo-044",
+      "name": "Vincent Beck",
+      "level": 2
+    },
+    {
+      "id": "demo-045",
+      "name": "Wanda Graf",
+      "level": 3
+    },
+    {
+      "id": "demo-046",
+      "name": "Xaver Otto",
+      "level": 1
+    },
+    {
+      "id": "demo-047",
+      "name": "Yvonne Seifert",
+      "level": 2
+    },
+    {
+      "id": "demo-048",
+      "name": "Zara Winkler",
+      "level": 3
+    },
+    {
+      "id": "demo-049",
+      "name": "Adrian Reuter",
+      "level": 1
+    },
+    {
+      "id": "demo-050",
+      "name": "Bianca Huber",
+      "level": 2
+    }
+  ],
+  "rounds": [],
+  "finished": false,
+  "useResultsForDraw": false,
+  "timedRounds": false,
+  "defaultMinutes": 8,
+  "nextRoundMinutes": 8,
+  "flyerImage": "",
+  "showFlyer": true,
+  "hallDisplay": "flyer",
+  "hallRankPage": 0
+}

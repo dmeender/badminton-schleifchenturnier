@@ -26,6 +26,7 @@ Offline nutzbare Turnierleitung für wechselnde Badminton-Doppel. Die gesamte An
 - Auf dem Beamer zwischen Flyer, Spielplan und Rangliste wechseln; der Ranglistenknopf öffnet bei Bedarf den Hallen-Tab, zeigt zehn Personen pro Seite und berücksichtigt nur abgeschlossene Runden
 - In der Hallenansicht bleibt Vollbild direkt erreichbar; Anzeigewechsel, Signalton, Backup und Schließen liegen im Menü „Weitere Optionen“
 - Beamer-Flyer vor der ersten Auslosung und zwischen Runden anzeigen; optional ein PNG-, JPG- oder WebP-Bild bis 1,5 MB wählen und zwischen Flyer und Spielplan überblenden
+- Ohne Flyerbild zeigt die Hallenansicht zwei stilisierte Schläger und einen Federball mit wechselnden Flugbahnen; bei reduzierter Bewegung bleibt die Grafik stehen
 - Auf GitHub Pages halten sich zwei Tabs im selben Browser auf demselben Gerät automatisch aktuell; mehrere Leitungstabs werden gewarnt und veraltete Änderungen beim Speichern abgefangen
 - Schleifchen und Rangliste automatisch berechnen; Gesamtspielzeit und Durchschnitt je Person auswerten
 - Im Reiter Spieler eine Person suchen und ihren Rundenverlauf mit Partnern, Gegnern, Ergebnissen, Pausen und Spielzeiten ansehen

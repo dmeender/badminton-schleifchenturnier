@@ -19,6 +19,8 @@ Offline nutzbare Turnierleitung für wechselnde Badminton-Doppel. Die gesamte An
 - Personen in der aktuellen Aufstellung tauschen; nach Rundenstart werden dabei Ergebnisse gelöscht und die Zeit neu gestartet
 - Noch offene Spiele in der aktuellen Runde anzeigen; Sieger erfassen, eine versehentliche Eingabe kurz rückgängig machen und Ergebnisse später korrigieren
 - Eine offene Runde nach Bestätigung abbrechen; abgeschlossene Runden bleiben erhalten
+- Nach der ersten Auslosung Personen über **Vorbereitung → Teilnehmende → Ausscheiden** aus künftigen Auslosungen nehmen und bei Bedarf reaktivieren. Vor dem Rundenstart wird die Aufstellung mit den verbleibenden Personen neu ausgelost; während einer laufenden Runde wird ein noch offenes Spiel der Person als Aufgabe gewertet. Bereits erfasste Ergebnisse bleiben bestehen.
+- Ein einzelnes laufendes Spiel über **Aufgabe dieses Spiels erfassen** auf der Feldkarte beenden. Das gegnerische Doppel erhält die Schleifchen; die restliche Runde läuft weiter. Die Aufgabe erscheint im Verlauf und kann über die Ergebniswahl korrigiert werden.
 - Rundenzeit nach der Auslosung manuell starten, pausieren und fortsetzen; Pausenzeit zählt weder für die Runde noch für einzelne Spiele
 - Optionaler Zeitmodus mit 8 Minuten Standard und eigener Dauer je Runde; Countdown gilt für alle Felder, stoppt bei null und lässt sich verlängern
 - Bei Zeitablauf bleiben Ergebnisse manuell erfassbar; Hallenansicht zeigt „Zeit abgelaufen“ und kann nach Aktivierung einen Signalton ausgeben

@@ -10,7 +10,7 @@ Offline nutzbare Turnierleitung für wechselnde Badminton-Doppel. Die gesamte An
 
 - Teilnehmende einzeln erfassen und ihre Spielstärke einschätzen
 - Vorbereitung in drei einzeln aufklappbaren Schritten durchgehen; nach Turnierangaben und Teilnehmerliste jeweils bewusst zum nächsten Schritt wechseln
-- In der Vorbereitung zunächst zehn Teilnehmende anzeigen, bei Bedarf alle einblenden; Namenssuche und Bearbeitung erfassen weiterhin die gesamte Liste
+- In der Vorbereitung zunächst die zehn zuletzt eingetragenen Teilnehmenden anzeigen; der Knopf „Alle Teilnehmenden anzeigen“ steht über der Liste. Nach dem Hinzufügen wird ein aktiver Suchfilter geleert. Suche und Bearbeitung erfassen weiterhin die gesamte Liste.
 - Auf Handys über die feste Navigation unten zwischen den Bereichen wechseln; Backup oben sichern
 - Anzahl der Felder einstellen
 - Anzahl der Felder zwischen Runden ändern; während einer offenen Runde bleibt sie gesperrt

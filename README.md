@@ -6,6 +6,16 @@ Offline nutzbare Turnierleitung für wechselnde Badminton-Doppel. Die gesamte An
 
 `index.html` auf einem Handy oder Laptop in einem Browser öffnen. Ein Webserver, eine Installation und eine Internetverbindung sind nicht erforderlich.
 
+## Kurzanleitung
+
+1. Unter **Vorbereitung → Turnier festlegen** Namen und Felderzahl eingeben. **Pausen als Freilos werten** ist standardmäßig aktiv und kann bis zum ersten Rundenabschluss ausgeschaltet werden. Mit aktiver Option erhält jede pausierende Person beim Abschluss der Runde ein Schleifchen.
+2. Unter **Teilnehmende eintragen** Namen und Spielstärken erfassen. Ohne Auswahl gilt „Mittel“. Bei langen Listen zeigt **Alle Teilnehmenden anzeigen** sämtliche Namen.
+3. Optional Rundenzeit, Beamer-Flyer und Nachrichtenlaufband einrichten.
+4. Runde auslosen, die Uhr manuell starten, für jedes Feld den Sieger eintragen und die Runde abschließen. Erst dann werden Freilose gewertet. Eine abgebrochene Runde vergibt keine Freilose.
+5. Nach jeder Runde **Backup sichern**. Ein Backup lässt sich unter **Vorbereitung → Daten & Sicherung → Backup importieren** wiederherstellen.
+
+Die [Karteikarte im Querformat](karteikarte-schleifchenturnier.png) fasst diese Schritte mit QR-Code zur Turnierseite zusammen.
+
 ## Funktionen
 
 - Teilnehmende einzeln erfassen und ihre Spielstärke einschätzen

@@ -15,6 +15,7 @@ Offline nutzbare Turnierleitung für wechselnde Badminton-Doppel. Die gesamte An
 - Anzahl der Felder einstellen
 - Anzahl der Felder zwischen Runden ändern; während einer offenen Runde bleibt sie gesperrt
 - Doppel und Pausen für jede Runde auslosen
+- In „Vorbereitung → Turnier festlegen“ die standardmäßig aktive Option „Pausen als Freilos werten“ bei Bedarf ausschalten. Bei aktiver Option erhält jede pausierende Person erst beim Rundenabschluss ein Schleifchen; die Rangliste trennt Siege und Freilose. Nach der ersten abgeschlossenen Runde ist die Option gesperrt. Ältere abgeschlossene Runden ohne gespeicherte Freilos-Wertung werden nicht rückwirkend verändert.
 - Ab Runde 3 auf Wunsch bisherige Siege pro gespieltem Spiel für ausgeglichenere Doppel berücksichtigen
 - Personen in der aktuellen Aufstellung tauschen; nach Rundenstart werden dabei Ergebnisse gelöscht und die Zeit neu gestartet
 - Noch offene Spiele in der aktuellen Runde anzeigen; Sieger erfassen, eine versehentliche Eingabe kurz rückgängig machen und Ergebnisse später korrigieren
